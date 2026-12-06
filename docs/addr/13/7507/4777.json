@@ -1,1 +1,1 @@
-{"o":[-2865203,14989746],"s":["Terewah Road","Mungindi-Goondiwindi Bridge Road"],"t":["Boomi","Boggabilla"],"p":["2405","2409"],"st":["NSW"],"a":[[-2269,59,0,0,0,"128",0],[-2459,3768,1,1,1,"4421",0]]}
+{"o":[-2865203,14989746],"s":["Mungindi-Goondiwindi Bridge Road","Terewah Road"],"t":["Boggabilla","Boomi"],"p":["2409","2405"],"st":["NSW"],"a":[[-2459,3768,0,0,0,"4421",0],[-2269,59,1,1,1,"128",0]]}
