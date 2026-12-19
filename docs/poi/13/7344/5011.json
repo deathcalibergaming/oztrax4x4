@@ -1,1 +1,1 @@
-{"o":[-3726531,14273438],"k":["amenity"],"v":["toilets"],"p":[[-3307,3085,0,2270429708,0,0]]}
+{"o":[-3726531,14273438],"k":["amenity","addr:housenumber","addr:street","brand","name","opening_hours","phone","website"],"v":["toilets","1481","Ararat Halls Gap Road","post_office","Australia Post","Moyston Post Office","Mo-Th 09:30-12:30; Fr 09:30-17:00","+61 413 698 098","https://auspost.com.au/locate/post-office/vic/moyston/3377/moyston-post-office-361623"],"p":[[-3307,3085,0,2270429708,0,0],[-2695,2453,0,12417236195,1,1,2,2,0,3,3,4,4,5,5,6,6,7,7,8]]}

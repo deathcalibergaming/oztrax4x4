@@ -1,1 +1,1 @@
-{"o":[-3350476,14712891],"k":["name","tourism"],"v":["Humbug Creek RA","camp_site"],"p":[[-1319,1801,0,316588457,0,0,1,1]]}
+{"o":[-3350476,14712891],"k":["access","camp_site","caravans","informal","name","tourism","highway","amenity","shelter_type"],"v":["yes","basic","Humbug Creek RA","camp_site","rest_area","no","Ridleys Rest Area","shelter","picnic_shelter"],"p":[[-1319,1801,0,316588457,0,0,1,1,2,0,3,0,4,2,5,3],[-1144,1594,0,14462474232,6,4,3,5,4,6],[-1153,1582,0,14462474237,7,7,8,8]]}
