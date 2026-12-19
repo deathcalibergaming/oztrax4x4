@@ -1,1 +1,1 @@
-{"o":[-3631513,14585449],"k":["amenity"],"v":["toilets"],"p":[[-1639,3963,0,14322429203,0,0]]}
+{"o":[-3631513,14585449],"k":["addr:housenumber","addr:street","amenity","brand","name","opening_hours","phone","website"],"v":["26","Main Street","post_office","Australia Post","Devenish Post Office","Mo-Fr 08:00-16:00","+61 3 5764 4263","https://auspost.com.au/locate/post-office/vic/devenish/3726/devenish-post-office-331192","toilets"],"p":[[-1572,4021,0,12415481508,0,0,1,1,2,2,3,3,4,4,5,5,6,6,7,7],[-1639,3963,0,14322429203,2,8]]}

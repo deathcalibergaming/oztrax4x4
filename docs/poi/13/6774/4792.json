@@ -1,1 +1,1 @@
-{"o":[-2922889,11768555],"k":["amenity","fuel:diesel","name"],"v":["fuel","yes","Paynes Find Roadhouse & Tavern"],"p":[[-3438,33,0,7743533864,0,0,1,1,2,2]]}
+{"o":[-2922889,11768555],"k":["amenity","fuel:diesel","name","access","capacity","network","operator","socket:type2_combo","socket:type2_combo:output"],"v":["fuel","yes","Paynes Find Roadhouse & Tavern","charging_station","2","Chargefox Paynes Find","Chargefox","140 kW"],"p":[[-3438,33,0,7743533864,0,0,1,1,2,2],[-3383,1,0,13784028856,3,1,0,3,4,4,2,5,5,6,6,6,7,4,8,7]]}

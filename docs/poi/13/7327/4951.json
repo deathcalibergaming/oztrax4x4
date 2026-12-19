@@ -1,1 +1,1 @@
-{"o":[-3513788,14198730],"k":["access","amenity","name"],"v":["customers","toilets","library","Walpeup Library"],"p":[[-6,3629,0,10706251451,0,0,1,1]],"n":[[-3,3648,0,10706251459,1,2,2,3]]}
+{"o":[-3513788,14198730],"k":["access","amenity","name","shelter_type","information","tourism"],"v":["customers","toilets","library","Walpeup Library","shelter","public_transport","board","Walpeup","information"],"p":[[-6,3629,0,10706251451,0,0,1,1],[-33,3677,0,14357346814,1,4,3,5],[-203,2795,0,14360110864,4,6,2,7,5,8]],"n":[[-3,3648,0,10706251459,1,2,2,3]]}
