@@ -16,7 +16,7 @@
 
    The build needs the tools and sources beside it, outside the repo - see
    README ("Offline maps"). OZT_TILES points at them; the default is the
-   folder on Mick's PC. A state takes a minute or two and 24 GB of heap is
+   folder on the build PC. A state takes a minute or two and 24 GB of heap is
    plenty; South Australia peaked well under it. */
 import fs from "node:fs";
 import path from "node:path";
