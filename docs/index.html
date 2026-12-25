@@ -311,7 +311,7 @@ select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,va
 
    Burnt Orange, and it is the one place a second accent is allowed in a view.
    This was Warm Sand for a day on the argument that rust means action and a
-   card already spends it on Navigate. Mick asked for the accent back because
+   card already spends it on Navigate. The accent was asked back because
    sand does not carry: the star is a mark you look for on a card you are
    scanning, and a filled sand star against sand text is the same weight as
    everything around it. Standing out is the whole job of this control, and on
@@ -4213,7 +4213,7 @@ const CFG = {
   /* Two sources putting the same house number and street this close are
      geocoding one house. 25 km is the right span for a town of one name
      and far too wide for a doorway - it would fold two genuinely different
-     12 Example Streets, in suburbs twenty minutes apart, into one. The
+     houses of one address, in suburbs twenty minutes apart, into one. The
      packs and the geocoder disagree by about nine metres on the same
      house, so this is generous by a factor of twenty-five and still far
      inside the gap between two streets that happen to share a name. */
@@ -10571,7 +10571,7 @@ map.on("click", function (e) {
    supermarket pin, so that in a town of eighty buildings the weekly shop
    stands out among forty other shop pins - but that grouping is about
    the map, not about the words. Calling a nameless convenience store
-   "Supermarket" sent one search looking for a Foodland that was a
+   "Supermarket" sent one search looking for a real one that was a
    kilometre up the road.
 
    The tag itself is the caption, tidied up. Only the values that read
@@ -11274,9 +11274,9 @@ function poiTitle(tags, kind) {
     if (!owner) return { name: "ATM", caption: true };
     return { name: /atm$/i.test(owner) ? owner : owner + " ATM", caption: false };
   }
-  /* Brand before operator: the brand is what is on the sign - IGA,
-     Foodland, Woolworths - while the operator is the company behind it, so
-     operator first turned a nameless IGA into "Metcash Trading Limited". */
+  /* Brand before operator: the brand is what is on the sign, while the
+     operator is the company behind it, so operator first turned a nameless
+     supermarket into the name of a trading company nobody has heard of. */
   /* a charger is often tagged with only the network it belongs to */
   const named = tags.name || tags.brand || tags.operator || (kind === "ev" && tags.network);
   return { name: named || poiCaption(tags, kind), caption: !named };
@@ -11707,7 +11707,7 @@ function dedupeByName(items) {
     });
   });
   /* A shop mapped twice - once named, once as a bare shop=supermarket node
-     with no name - arrived as two cards, "Foodland" and a caption reading
+     with no name - arrived as two cards, its name and a caption reading
      "Supermarket", and nothing merged them because the caption is not a
      name. Standing this close and of the same kind, it is the same place,
      and the caption says strictly less than the name beside it.
@@ -12208,7 +12208,7 @@ const FUEL_GROUPS = {
 
    This is read down the columns, not across the rows: the petrols in
    ascending octane down the left, then diesel, e85 and LPG down the right.
-   Mick's arrangement. It keeps the four grades that are the same kind of
+   The owner's arrangement. It keeps the four grades that are the same kind of
    thing in one unbroken run, which reading across cannot do.
 
    The list is also the order the card prints its price rows, where there are
@@ -15281,42 +15281,38 @@ function yieldToPage() {
    For a centre the map cannot answer. A shop inside one is a pin in the
    middle of a building with car parks on every side, and nothing mapped
    says which of them is the shop's; parkFor leaves it alone, and the
-   route ends on whatever service road runs nearest the pin. These are all
-   Mick's, from the car park he uses:
-   - Parabanks, Salisbury. Coles is on the east side and the route ended on
-     the service road there; he parks on the Woolworths and Big W side,
-     the west, and walks through.
-   - Hollywood Plaza, Salisbury Downs. The route came in off Winzor Street
-     to the service road on the west wall; he comes in off Spains Road and
-     parks at the back, the car park down the east side.
-   - Kmart, Main North Road, Smithfield, beside Munno Para Boulevard. The
-     route ended on Konanda Road, the residential street behind it; he
-     parks in the big car park to the south. Only the Kmart end of the
-     building, a box 45 m round its pin: Foodland and the shops at the far
-     end have car parks of their own beside them.
-   - The IGA, Northbri Avenue, Salisbury East, and the two strips of shops
-     beside it. parkFor already put this one in the front car park, in
-     through the median gap nearer the shop; Mick recorded the trip and
-     asked for it to end where he stopped recording, which is just inside
-     the southern gap - the way he turns in. So `at` is the last fix of
-     that recording, on the driveway in from the gap.
+   route ends on whatever service road runs nearest the pin. Each one is
+   from a driver who parks there:
+   - Centre 1. The route ended on the service road down the east side; the
+     car park wanted is the west one.
+   - Centre 2. The route came in to the service road on the west wall; the
+     car park wanted is the one at the back, down the east side.
+   - Centre 3. The route ended on the residential street behind it; the car
+     park wanted is the big one to the south. Only the south end of the
+     building, a box 45 m round one shop's pin: the shops at the far end
+     have car parks of their own beside them.
+   - Centre 4, a supermarket and the two strips of shops beside it. parkFor
+     already put this one in the front car park, in through the median gap
+     nearer the shop; the trip was recorded, to end just inside the
+     southern gap instead. So `at` is the last fix of that recording, on
+     the driveway in from the gap.
    The outlines are the centres' own buildings in OpenStreetMap, cut to a
    dozen corners, or a box where the place is one shop of a long one, or
    the hull round the few buildings of a small centre. */
 const PARK_AT = [
-  { name: "Parabanks, Salisbury", at: [-34.76076, 138.6456],
+  { name: "Centre 1", at: [-34.76076, 138.6456],
     edge: [[-34.7613, 138.64591], [-34.76167, 138.64613], [-34.76147, 138.64675], [-34.76134, 138.6467],
            [-34.76115, 138.64752], [-34.76067, 138.64738], [-34.76062, 138.64752], [-34.76039, 138.64741],
            [-34.76055, 138.64695], [-34.76041, 138.64725], [-34.76008, 138.64687], [-34.76042, 138.64624],
            [-34.75991, 138.64658], [-34.75946, 138.64537], [-34.76006, 138.64507], [-34.76016, 138.64538]] },
-  { name: "Hollywood Plaza, Salisbury Downs", at: [-34.76775, 138.62574],
+  { name: "Centre 2", at: [-34.76775, 138.62574],
     edge: [[-34.76717, 138.62464], [-34.76734, 138.62522], [-34.7667, 138.62574], [-34.76706, 138.62614],
            [-34.76748, 138.62579], [-34.76763, 138.62537], [-34.7683, 138.62574], [-34.76903, 138.62496],
            [-34.76841, 138.62469], [-34.76861, 138.62415], [-34.76879, 138.62412], [-34.76872, 138.62364],
            [-34.76822, 138.62395], [-34.76774, 138.62367]] },
-  { name: "Kmart, Main North Road, Smithfield", at: [-34.68931, 138.68708],
+  { name: "Centre 3", at: [-34.68931, 138.68708],
     edge: [[-34.68831, 138.68701], [-34.68831, 138.68799], [-34.68911, 138.68799], [-34.68911, 138.68701]] },
-  { name: "IGA, Northbri Avenue, Salisbury East", at: [-34.791036, 138.654099],
+  { name: "Centre 4", at: [-34.791036, 138.654099],
     edge: [[-34.791, 138.65332], [-34.79123, 138.6537], [-34.79123, 138.65373], [-34.79112, 138.65383],
            [-34.7904, 138.65427], [-34.79021, 138.65394], [-34.79035, 138.65382], [-34.79045, 138.65373]] }
 ];
@@ -16191,11 +16187,11 @@ const Route = {
      of the shop the parking is.
 
      A shop's pin is the middle of its roof, and the road nearest the middle
-     of a roof is whichever lane happens to run closest to it. At the IGA on
-     Northbri Avenue that is the strip of bays down the shop's north-east
-     side, and the way into it is round the back, by Eusebio Drive and
-     Sobers Street. The centre's car park is out the front, where it is
-     parked in and turned into off Northbri Avenue; the two ways in were
+     of a roof is whichever lane happens to run closest to it. At the
+     supermarket this was reported from, that is the strip of bays down the
+     shop's north-east side, and the way into it is round the back, by the
+     side streets. The centre's car park is out the front, where it is
+     parked in and turned into off the main road; the two ways in were
      priced 362.6 and 363.3, so the lane nearest the roof decided it, and
      it was reported as the directions always sending the car round the
      back.
@@ -17192,7 +17188,7 @@ function dedupePlaces(list) {
     for (let i = 0; i < bucket.length && !joined; i++) {
       /* A doorway is not a town. Two places of one name 25 km apart are
          one town mapped twice; two addresses of one name 25 km apart are
-         two different houses on two different Example Streets, and
+         two different houses on two streets that share a name, and
          folding them would answer the wrong one. The suggestion list
          reconciles addresses on the same span, so the list under the box
          and the list behind Search cannot disagree about what one address
@@ -17542,7 +17538,7 @@ function showSuggest(q, list) {
   list.forEach(function (s) { if (s.addrKey) claimed[s.addrKey] = 1; });
   /* The key alone was not enough, because it carries the town and the two
      sources do not agree on what the town is. The packs name the suburb -
-     "12 example street|the suburb" - and Photon reports p.city, which
+     "12 example street|prospect" - and Photon reports p.city, which
      in a capital is the capital: "12 example street|adelaide". Same house,
      two keys, so neither claimed the other and it appeared twice under the
      box. Country towns hid it: in Hawker the city is Hawker, the keys
@@ -17574,7 +17570,7 @@ function showSuggest(q, list) {
   });
   /* Nearest first. Everything on this list already matched what was
      typed, so distance is the only question left - and out here the
-     Example Street an hour away beats the one in Queensland.
+     street an hour away beats the one of the same name in Queensland.
 
      Sorted on every render rather than once when fetched, so narrowing
      the list cannot leave it in the order of an older position. */
@@ -17733,10 +17729,10 @@ async function suggestPlaces(q) {
     const addr = fmtAddress(p.housenumber, p.street);
     const label = p.name || addr;
     if (!label) return;
-    /* A node named only by its house number - "30" - is the address said
+    /* A node named only by its house number - "12" - is the address said
        badly. Worse, it reads as a named place standing at that address,
        so it claimed the spot and suppressed the real "12 Example Street"
-       record sitting beside it. A trailing letter is still a number: 30A. */
+       record sitting beside it. A trailing letter is still a number: 12A. */
     if (/^[\d\s\/-]+[A-Za-z]?$/.test(label)) return;
     /* Matches the committed search, which is limited to the country you
        are standing in - suggestions offering what Search cannot find
@@ -19980,7 +19976,7 @@ function navBuildTurns() {
        Except the turn off the road into a car park, on a route that
        arrives in one (Nav.arrive): the end is then a spot inside it, not
        the side of a road, and the turn in is the one thing the driver
-       needs telling. At the IGA on Northbri Avenue the spot Mick parks is
+       needs telling. At the last of the PARK_AT centres that spot is
        seventeen metres past the right turn through the median, and the
        voice went from the roundabout straight to "arrive at your
        destination" with the turn never said. */
@@ -20069,7 +20065,7 @@ function navBuildTurns() {
        matters: it is the only thing in the packs that separates the arcs of
        a roundabout from the driveway of a shopping centre. Measured on
        Northbri Avenue, the roundabout's arcs are one-way tertiary chords of
-       five to fifteen metres and the IGA's driveway is a two-way service
+       five to fifteen metres and the centre's driveway is a two-way service
        way of forty-eight, and unnamed-and-short alone could not tell them
        apart: the entrance and the turn into the car park past it were
        grouped, their two right turns summed to 242 degrees, and the group

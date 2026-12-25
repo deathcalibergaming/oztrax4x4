@@ -1694,7 +1694,7 @@ town: twenty metres apart is one junction drawn as two, and a leg that is
 and the one-way bit is the one that matters — it is the only thing in the
 packs that separates the arcs of a roundabout from the driveway of a shopping
 centre. On Northbri Avenue the roundabout's arcs are one-way chords of five
-to fifteen metres and the IGA's driveway is a two-way service way of
+to fifteen metres and the centre's driveway is a two-way service way of
 forty-eight; unnamed-and-short could not tell them apart, so the entrance and
 the turn into the car park past it were grouped, their two right turns summed
 to 242 degrees, and the group came out as a **left**. That was a real drive,
