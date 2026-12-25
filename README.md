@@ -258,7 +258,7 @@ corner. On the same 40 trips, of the 241 corners onto a named road:
 
 A report from the road is replayed with `NavSim.path`: the app is told the
 destination and the vehicle is driven the way the driver went. The report
-was 30 Turquoise Drive to the IGA on Northbri Avenue, by Chess Street -
+was a suburban trip by way of Chess Street -
 nothing said at the end of Chess Street, where the route turns right onto
 Clayson Road and left onto Northbri Avenue twenty metres along, and nothing
 again until well down Northbri Avenue. Turns that close were being read as
@@ -384,12 +384,11 @@ than 30 degrees off on 68 fixes of 12,703 against 59, none over 90.
 
 **The map closes in twice for a turn.** Auto Zoom went to 17 for a turn
 and the report was that nothing happened coming up to one. Replayed with
-`NavSim.path` on the Turquoise Drive trip, the map was closed in on 272
+`NavSim.path` on the trip it came from, the map was closed in on 272
 fixes of 297 - from four seconds after setting off - because suburban turns
 sit inside one another's 250 m reach. Now 18 from 100 m (or six seconds)
 before each turn and back to 17 after it: on the same trip it steps in for
-Marquisite Drive, Welby Avenue, Daphne Road, Chess Street, Clayson Road and
-Eusebio Drive, staying in where the next turn is under 100 m on. Checked on
+each of the six turns, staying in where the next turn is under 100 m on. Checked on
 the camera itself with the frames driven by hand: 15 to 17 at 186 m, 18 at
 86 m, 15 once past; a pinch out to 16 held until the next step and was not
 saved.
@@ -833,7 +832,7 @@ over it:
                                         ANDROID_HOME at the Android SDK
 
 Capacitor 8 needs **JDK 21**; the Bubblewrap build needs 17, and both live
-under `C:\Users\mickj\.bubblewrap\`. The release build carries the Play
+under `%USERPROFILE%\.bubblewrap\`. The release build carries the Play
 package ID with version code 4, one above the TWA's, so it goes to Play as
 an update.
 

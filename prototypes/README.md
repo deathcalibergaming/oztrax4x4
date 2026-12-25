@@ -131,7 +131,7 @@ Still unchecked, and none of it is small:
 
 - **OpenFreeMap's terms for bulk offline use.** The same question that stopped
   the raster packs. Settle it before building anything.
-- **Behaviour on Mick's actual phone** — GPU, memory and battery under a
+- **Behaviour on an actual phone** — GPU, memory and battery under a
   GL renderer, none of which a desktop tells you.
 - **The styling is an afternoon's rough pass**, not a design.
 - **Nothing here is offline yet.** It proves the size of a pack, not that the
@@ -161,7 +161,7 @@ and each is worth something on its own.
 no network. Checked against the US Naval Observatory across Adelaide, Mt Dare,
 Mount Gambier, Hobart and Birdsville at midsummer, midwinter and the equinox:
 thirty comparisons, 16 seconds mean error, 42 at worst, and USNO rounds to the
-minute so most of that is the rounding. The web API Mick found
+minute so most of that is the rounding. The web API that was suggested
 (`sunrise-sunset.org`) does work — https, CORS open, ~800 ms — and is out by up
 to 132 seconds against the same figures, besides needing signal at dusk on the
 Oodnadatta Track, which is where there is none.
@@ -207,7 +207,7 @@ the trail and route, canvas rather than SVG, casings in one pass and surfaces in
 another, weight and colour by class and scaled to zoom, tracks in their own
 colour because on this app a track is not a lesser road.
 
-**Why it is parked.** Mick's judgement on the road: not working well enough to
+**Why it is parked.** The judgement on the road: not working well enough to
 keep. The filter half is the weak one — it is a single equation applied to a
 finished picture rather than cartography, so it lands well in the places it was
 tested and cannot promise anything anywhere else.
